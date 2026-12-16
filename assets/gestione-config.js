@@ -1,7 +1,8 @@
 // Public calculator terms: operator inputs and the published fee, deposit, term and share rules.
 export const gestioneConfig = {
-  // Monthly fixed fee chosen by the operator.
-  fee: { min: 1000, max: 2500, step: 100, default: 1000 },
+  // Monthly fixed fee. It trades against the share: the operator can lower one only by raising
+  // the other, neutrally at `share.referenceTurnover`, so neither side gains at that turnover.
+  fee: { min: 1000, max: 2500, step: 100, default: 1800 },
   // Deposit chosen by the operator.
   deposit: { min: 3000, max: 15000, step: 1000, default: 3000 },
   // Commitment in months.
@@ -10,7 +11,7 @@ export const gestioneConfig = {
   share: {
     base: 16,
     floor: 8,
-    discountPer100Fee: 0.4,
+    referenceTurnover: 20000,
     discountPer1000Deposit: 0.1,
     discountPer12Months: 0.4,
   },
@@ -24,14 +25,30 @@ export const gestioneConfig = {
   otherCosts: { min: 300, max: 2500, step: 50, default: 900 },
 };
 
+function shareBeforeFee(config, deposit, term) {
+  const s = config.share;
+  return (
+    s.base -
+    ((deposit - config.deposit.min) / 1000) * s.discountPer1000Deposit -
+    ((term - config.term.options[0]) / 12) * s.discountPer12Months
+  );
+}
+
 export function gestioneShare(config, fee, deposit, term) {
   const s = config.share;
-  const rate =
-    s.base -
-    ((fee - config.fee.min) / 100) * s.discountPer100Fee -
-    ((deposit - config.deposit.min) / 1000) * s.discountPer1000Deposit -
-    ((term - config.term.options[0]) / 12) * s.discountPer12Months;
+  const rate = shareBeforeFee(config, deposit, term) - ((fee - config.fee.min) / s.referenceTurnover) * 100;
   return Math.max(s.floor, Math.round(rate * 100) / 100);
+}
+
+// Highest fee that keeps the trade neutral: every band the reference turnover reaches must stay
+// above the floor, otherwise a higher fee would no longer lower the royalty by the same amount.
+export function gestioneFeeMax(config, deposit, term) {
+  const s = config.share;
+  const bandsReached = config.bands.thresholds.filter((t) => t < s.referenceTurnover).length;
+  const minRate = s.floor - config.bands.step * bandsReached;
+  const room = ((shareBeforeFee(config, deposit, term) - minRate) * s.referenceTurnover) / 100;
+  const steps = Math.floor(Math.round(room * 100) / 100 / config.fee.step);
+  return Math.max(config.fee.min, Math.min(config.fee.max, config.fee.min + steps * config.fee.step));
 }
 
 export function gestioneBandRates(config, rate) {

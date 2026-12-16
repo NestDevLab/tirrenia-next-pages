@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-preview-mode="release" data-content-revision="2026-12-16.3">
+<html lang="en" data-preview-mode="release" data-content-revision="2026-12-16.4">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -849,12 +849,12 @@
           <summary class="path-option__summary">
             <span class="path-card__label">Management</span>
             <h3 class="path-option__title">Run Tirrenia for a fee and a share</h3>
-            <span class="path-option__teaser">Choose fee, deposit and term, and calculate income, costs and what is left for you.</span>
+            <span class="path-option__teaser">Calculate income, costs and what is left for you.</span>
             <span class="path-option__toggle" aria-hidden="true"></span>
           </summary>
-        <div class="gestione" data-gestione data-gestione-config="{&quot;fee&quot;:{&quot;min&quot;:1000,&quot;max&quot;:2500,&quot;step&quot;:100,&quot;default&quot;:1000},&quot;deposit&quot;:{&quot;min&quot;:3000,&quot;max&quot;:15000,&quot;step&quot;:1000,&quot;default&quot;:3000},&quot;term&quot;:{&quot;options&quot;:[12,24,36],&quot;default&quot;:12},&quot;share&quot;:{&quot;base&quot;:16,&quot;floor&quot;:8,&quot;discountPer100Fee&quot;:0.4,&quot;discountPer1000Deposit&quot;:0.1,&quot;discountPer12Months&quot;:0.4},&quot;bands&quot;:{&quot;thresholds&quot;:[15000,30000],&quot;step&quot;:-2},&quot;dailyTurnover&quot;:{&quot;min&quot;:150,&quot;max&quot;:2000,&quot;step&quot;:10,&quot;default&quot;:800},&quot;openDays&quot;:{&quot;min&quot;:12,&quot;max&quot;:30,&quot;step&quot;:1,&quot;default&quot;:25},&quot;goodsPercent&quot;:{&quot;min&quot;:20,&quot;max&quot;:45,&quot;step&quot;:1,&quot;default&quot;:32},&quot;staff&quot;:{&quot;min&quot;:0,&quot;max&quot;:12000,&quot;step&quot;:250,&quot;default&quot;:4000},&quot;otherCosts&quot;:{&quot;min&quot;:300,&quot;max&quot;:2500,&quot;step&quot;:50,&quot;default&quot;:900}}" data-gestione-labels="{&quot;share&quot;:&quot;Tirrenia share of turnover&quot;,&quot;bands&quot;:&quot;Above {t1} of monthly turnover the share drops to {r2}, above {t2} to {r3}.&quot;,&quot;perDay&quot;:&quot;per day&quot;,&quot;unreachable&quot;:&quot;Not reachable with these choices&quot;}">
+        <div class="gestione" data-gestione data-gestione-config="{&quot;fee&quot;:{&quot;min&quot;:1000,&quot;max&quot;:2500,&quot;step&quot;:100,&quot;default&quot;:1800},&quot;deposit&quot;:{&quot;min&quot;:3000,&quot;max&quot;:15000,&quot;step&quot;:1000,&quot;default&quot;:3000},&quot;term&quot;:{&quot;options&quot;:[12,24,36],&quot;default&quot;:12},&quot;share&quot;:{&quot;base&quot;:16,&quot;floor&quot;:8,&quot;referenceTurnover&quot;:20000,&quot;discountPer1000Deposit&quot;:0.1,&quot;discountPer12Months&quot;:0.4},&quot;bands&quot;:{&quot;thresholds&quot;:[15000,30000],&quot;step&quot;:-2},&quot;dailyTurnover&quot;:{&quot;min&quot;:150,&quot;max&quot;:2000,&quot;step&quot;:10,&quot;default&quot;:800},&quot;openDays&quot;:{&quot;min&quot;:12,&quot;max&quot;:30,&quot;step&quot;:1,&quot;default&quot;:25},&quot;goodsPercent&quot;:{&quot;min&quot;:20,&quot;max&quot;:45,&quot;step&quot;:1,&quot;default&quot;:32},&quot;staff&quot;:{&quot;min&quot;:0,&quot;max&quot;:12000,&quot;step&quot;:250,&quot;default&quot;:4000},&quot;otherCosts&quot;:{&quot;min&quot;:300,&quot;max&quot;:2500,&quot;step&quot;:50,&quot;default&quot;:900}}" data-gestione-labels="{&quot;share&quot;:&quot;Tirrenia share of turnover&quot;,&quot;bands&quot;:&quot;The share falls as monthly turnover grows: {r1} up to {t1}, {r2} on the part up to {t2}, {r3} above.&quot;,&quot;perDay&quot;:&quot;per day&quot;,&quot;unreachable&quot;:&quot;Not reachable with these choices&quot;,&quot;belowBreakEven&quot;:&quot;Careful: at this turnover you are below break-even and losing money. You need at least {perDay} a day.&quot;}">
           <div class="gestione__intro">
-            <p>Tirrenia provides the fitted-out venue and the tools; you bring the presence, the team and the ideas. The higher the fixed fee, deposit and term you choose, the lower the share of turnover.</p>
+            <p>Tirrenia provides the venue, equipment and tools. You run the business and pay a fixed fee plus a share of turnover.</p>
             <div class="gestione__roles">
               <div>
                 <h4>What Tirrenia provides</h4>
@@ -874,8 +874,9 @@
               <div class="gestione-field">
                 <label class="gestione-field__label" for="gestione-fee">Fixed monthly fee</label>
                 <output class="gestione-field__value" for="gestione-fee" data-gestione-out="fee" data-unit="eur"></output>
-                <input id="gestione-fee" type="range" min="1000" max="2500" step="100" value="1000" data-gestione-input="fee">
+                <input id="gestione-fee" type="range" min="1000" max="2500" step="100" value="1800" data-gestione-input="fee">
               </div>
+              <p class="gestione-hint">Lower fee, higher share. Higher fee, lower share.</p>
 
               <div class="gestione-field">
                 <label class="gestione-field__label" for="gestione-deposit">Deposit</label>
@@ -898,6 +899,7 @@
                   <span>36 months</span>
                 </label></div>
               </div>
+              <p class="gestione-hint">A larger deposit and a longer commitment lower the share.</p>
               <p class="gestione-share"><span>Tirrenia share of turnover</span> <strong data-gestione-out="rate"></strong></p>
               <p class="gestione-bands" data-gestione-out="bands"></p>
             </fieldset>
@@ -935,6 +937,7 @@
               </div>
             </fieldset>
             <div class="gestione-result">
+              <p class="gestione-alert" data-gestione-out="alert" role="status"></p>
               <div class="gestione-result__totals">
                 <p><span>Monthly income</span><strong data-gestione-out="turnover"></strong></p>
                 <p><span>Monthly costs</span><strong data-gestione-out="costs"></strong></p>
@@ -948,7 +951,7 @@
                 <div><dt>Utilities and other costs</dt><dd data-gestione-out="lineOther"></dd></div>
                 <div class="gestione-result__break-even"><dt>Turnover needed to break even</dt><dd data-gestione-out="breakEven"></dd></div>
               </dl>
-              <p class="gestione-result__disclaimer">Indicative monthly estimate, excluding VAT, before tax. Starting values are examples: enter your own.</p>
+              <p class="gestione-result__disclaimer">Indicative monthly estimate, excluding VAT, before taxes.</p>
               <a class="button button--primary" href="#contact">Talk to us about management</a>
             </div>
           </div>
