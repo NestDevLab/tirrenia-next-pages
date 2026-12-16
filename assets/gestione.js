@@ -43,7 +43,7 @@ if (root) {
     const month = gestioneMonth(config, input);
     const [t1, t2] = config.bands.thresholds;
     out('rate').textContent = pct(month.rate);
-    out('bands').textContent = labels.bands
+    out('bands').textContent = month.rate === 0 ? labels.noShare : labels.bands
       .replace(/\{t1\}/g, eur(t1))
       .replace(/\{t2\}/g, eur(t2))
       .replace('{r1}', pct(month.bandRates[0]))
