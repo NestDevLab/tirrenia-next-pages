@@ -1,3 +1,4 @@
+import './gestione.js';
 import { clearChatHistory, readChatHistory, writeChatHistory } from './chat-history.js';
 import { parseChatMarkdown } from './chat-markdown.js';
 
@@ -232,23 +233,6 @@ document.querySelectorAll('[data-carousel]').forEach((carousel) => {
 
   window.addEventListener('load', measure, { once: true });
   requestAnimationFrame(measure);
-});
-
-document.querySelectorAll('[data-path-open]').forEach((button) => {
-  const dialog = document.getElementById(button.dataset.pathOpen);
-  if (!(dialog instanceof HTMLDialogElement)) return;
-
-  button.addEventListener('click', () => {
-    dialog.dataset.returnFocus = button.dataset.pathOpen;
-    if (typeof dialog.showModal === 'function') dialog.showModal();
-    else dialog.setAttribute('open', '');
-  });
-
-  dialog.querySelector('[data-path-close]')?.addEventListener('click', () => dialog.close());
-  dialog.addEventListener('click', (event) => {
-    if (event.target === dialog) dialog.close();
-  });
-  dialog.addEventListener('close', () => button.focus({ preventScroll: true }));
 });
 
 document.querySelectorAll('[data-chat-dialog]').forEach((dialog) => {
