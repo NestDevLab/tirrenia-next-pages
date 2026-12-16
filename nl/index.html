@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="nl" data-preview-mode="release" data-content-revision="2026-12-16.3">
+<html lang="nl" data-preview-mode="release" data-content-revision="2026-12-16.4">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -849,12 +849,12 @@
           <summary class="path-option__summary">
             <span class="path-card__label">Uitbating</span>
             <h3 class="path-option__title">Run Tirrenia voor een vergoeding en een aandeel</h3>
-            <span class="path-option__teaser">Kies vergoeding, borg en looptijd en bereken inkomsten, kosten en wat er overblijft.</span>
+            <span class="path-option__teaser">Bereken inkomsten, kosten en wat er overblijft.</span>
             <span class="path-option__toggle" aria-hidden="true"></span>
           </summary>
-        <div class="gestione" data-gestione data-gestione-config="{&quot;fee&quot;:{&quot;min&quot;:1000,&quot;max&quot;:2500,&quot;step&quot;:100,&quot;default&quot;:1000},&quot;deposit&quot;:{&quot;min&quot;:3000,&quot;max&quot;:15000,&quot;step&quot;:1000,&quot;default&quot;:3000},&quot;term&quot;:{&quot;options&quot;:[12,24,36],&quot;default&quot;:12},&quot;share&quot;:{&quot;base&quot;:16,&quot;floor&quot;:8,&quot;discountPer100Fee&quot;:0.4,&quot;discountPer1000Deposit&quot;:0.1,&quot;discountPer12Months&quot;:0.4},&quot;bands&quot;:{&quot;thresholds&quot;:[15000,30000],&quot;step&quot;:-2},&quot;dailyTurnover&quot;:{&quot;min&quot;:150,&quot;max&quot;:2000,&quot;step&quot;:10,&quot;default&quot;:800},&quot;openDays&quot;:{&quot;min&quot;:12,&quot;max&quot;:30,&quot;step&quot;:1,&quot;default&quot;:25},&quot;goodsPercent&quot;:{&quot;min&quot;:20,&quot;max&quot;:45,&quot;step&quot;:1,&quot;default&quot;:32},&quot;staff&quot;:{&quot;min&quot;:0,&quot;max&quot;:12000,&quot;step&quot;:250,&quot;default&quot;:4000},&quot;otherCosts&quot;:{&quot;min&quot;:300,&quot;max&quot;:2500,&quot;step&quot;:50,&quot;default&quot;:900}}" data-gestione-labels="{&quot;share&quot;:&quot;Aandeel Tirrenia in de omzet&quot;,&quot;bands&quot;:&quot;Boven {t1} maandomzet daalt het aandeel naar {r2}, boven {t2} naar {r3}.&quot;,&quot;perDay&quot;:&quot;per dag&quot;,&quot;unreachable&quot;:&quot;Niet haalbaar met deze keuzes&quot;}">
+        <div class="gestione" data-gestione data-gestione-config="{&quot;fee&quot;:{&quot;min&quot;:1000,&quot;max&quot;:2500,&quot;step&quot;:100,&quot;default&quot;:1800},&quot;deposit&quot;:{&quot;min&quot;:3000,&quot;max&quot;:15000,&quot;step&quot;:1000,&quot;default&quot;:3000},&quot;term&quot;:{&quot;options&quot;:[12,24,36],&quot;default&quot;:12},&quot;share&quot;:{&quot;base&quot;:16,&quot;floor&quot;:8,&quot;referenceTurnover&quot;:20000,&quot;discountPer1000Deposit&quot;:0.1,&quot;discountPer12Months&quot;:0.4},&quot;bands&quot;:{&quot;thresholds&quot;:[15000,30000],&quot;step&quot;:-2},&quot;dailyTurnover&quot;:{&quot;min&quot;:150,&quot;max&quot;:2000,&quot;step&quot;:10,&quot;default&quot;:800},&quot;openDays&quot;:{&quot;min&quot;:12,&quot;max&quot;:30,&quot;step&quot;:1,&quot;default&quot;:25},&quot;goodsPercent&quot;:{&quot;min&quot;:20,&quot;max&quot;:45,&quot;step&quot;:1,&quot;default&quot;:32},&quot;staff&quot;:{&quot;min&quot;:0,&quot;max&quot;:12000,&quot;step&quot;:250,&quot;default&quot;:4000},&quot;otherCosts&quot;:{&quot;min&quot;:300,&quot;max&quot;:2500,&quot;step&quot;:50,&quot;default&quot;:900}}" data-gestione-labels="{&quot;share&quot;:&quot;Aandeel Tirrenia in de omzet&quot;,&quot;bands&quot;:&quot;Het aandeel daalt naarmate de maandomzet stijgt: {r1} tot {t1}, {r2} over het deel tot {t2}, {r3} daarboven.&quot;,&quot;perDay&quot;:&quot;per dag&quot;,&quot;unreachable&quot;:&quot;Niet haalbaar met deze keuzes&quot;,&quot;belowBreakEven&quot;:&quot;Let op: bij deze omzet zit je onder het break-evenpunt en verlies je geld. Je hebt minstens {perDay} per dag nodig.&quot;}">
           <div class="gestione__intro">
-            <p>Tirrenia levert de ingerichte zaak en de hulpmiddelen; jij brengt aanwezigheid, team en ideeën. Hoe hoger de vaste vergoeding, borg en looptijd die je kiest, hoe lager het omzetaandeel.</p>
+            <p>Tirrenia levert de locatie, apparatuur en hulpmiddelen. Jij runt de zaak en betaalt een vaste vergoeding plus een aandeel in de omzet.</p>
             <div class="gestione__roles">
               <div>
                 <h4>Wat Tirrenia levert</h4>
@@ -874,8 +874,9 @@
               <div class="gestione-field">
                 <label class="gestione-field__label" for="gestione-fee">Vaste maandvergoeding</label>
                 <output class="gestione-field__value" for="gestione-fee" data-gestione-out="fee" data-unit="eur"></output>
-                <input id="gestione-fee" type="range" min="1000" max="2500" step="100" value="1000" data-gestione-input="fee">
+                <input id="gestione-fee" type="range" min="1000" max="2500" step="100" value="1800" data-gestione-input="fee">
               </div>
+              <p class="gestione-hint">Lagere vergoeding, hoger aandeel. Hogere vergoeding, lager aandeel.</p>
 
               <div class="gestione-field">
                 <label class="gestione-field__label" for="gestione-deposit">Borg</label>
@@ -898,6 +899,7 @@
                   <span>36 maanden</span>
                 </label></div>
               </div>
+              <p class="gestione-hint">Een hogere borg en een langere looptijd verlagen het aandeel.</p>
               <p class="gestione-share"><span>Aandeel Tirrenia in de omzet</span> <strong data-gestione-out="rate"></strong></p>
               <p class="gestione-bands" data-gestione-out="bands"></p>
             </fieldset>
@@ -935,6 +937,7 @@
               </div>
             </fieldset>
             <div class="gestione-result">
+              <p class="gestione-alert" data-gestione-out="alert" role="status"></p>
               <div class="gestione-result__totals">
                 <p><span>Inkomsten per maand</span><strong data-gestione-out="turnover"></strong></p>
                 <p><span>Kosten per maand</span><strong data-gestione-out="costs"></strong></p>
@@ -948,7 +951,7 @@
                 <div><dt>Energie en overige kosten</dt><dd data-gestione-out="lineOther"></dd></div>
                 <div class="gestione-result__break-even"><dt>Omzet om quitte te spelen</dt><dd data-gestione-out="breakEven"></dd></div>
               </dl>
-              <p class="gestione-result__disclaimer">Indicatieve schatting per maand, exclusief btw, vóór belasting. De startwaarden zijn voorbeelden: vul je eigen cijfers in.</p>
+              <p class="gestione-result__disclaimer">Indicatieve schatting per maand, exclusief btw, vóór belastingen.</p>
               <a class="button button--primary" href="#contact">Praat met ons over uitbating</a>
             </div>
           </div>

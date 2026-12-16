@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it" data-preview-mode="release" data-content-revision="2026-12-16.3">
+<html lang="it" data-preview-mode="release" data-content-revision="2026-12-16.4">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -849,12 +849,12 @@
           <summary class="path-option__summary">
             <span class="path-card__label">Gestione</span>
             <h3 class="path-option__title">Gestisci Tirrenia con un canone e una quota</h3>
-            <span class="path-option__teaser">Scegli canone, caparra e durata e calcola entrate, uscite e quanto ti resta.</span>
+            <span class="path-option__teaser">Calcola entrate, uscite e quanto ti resta.</span>
             <span class="path-option__toggle" aria-hidden="true"></span>
           </summary>
-        <div class="gestione" data-gestione data-gestione-config="{&quot;fee&quot;:{&quot;min&quot;:1000,&quot;max&quot;:2500,&quot;step&quot;:100,&quot;default&quot;:1000},&quot;deposit&quot;:{&quot;min&quot;:3000,&quot;max&quot;:15000,&quot;step&quot;:1000,&quot;default&quot;:3000},&quot;term&quot;:{&quot;options&quot;:[12,24,36],&quot;default&quot;:12},&quot;share&quot;:{&quot;base&quot;:16,&quot;floor&quot;:8,&quot;discountPer100Fee&quot;:0.4,&quot;discountPer1000Deposit&quot;:0.1,&quot;discountPer12Months&quot;:0.4},&quot;bands&quot;:{&quot;thresholds&quot;:[15000,30000],&quot;step&quot;:-2},&quot;dailyTurnover&quot;:{&quot;min&quot;:150,&quot;max&quot;:2000,&quot;step&quot;:10,&quot;default&quot;:800},&quot;openDays&quot;:{&quot;min&quot;:12,&quot;max&quot;:30,&quot;step&quot;:1,&quot;default&quot;:25},&quot;goodsPercent&quot;:{&quot;min&quot;:20,&quot;max&quot;:45,&quot;step&quot;:1,&quot;default&quot;:32},&quot;staff&quot;:{&quot;min&quot;:0,&quot;max&quot;:12000,&quot;step&quot;:250,&quot;default&quot;:4000},&quot;otherCosts&quot;:{&quot;min&quot;:300,&quot;max&quot;:2500,&quot;step&quot;:50,&quot;default&quot;:900}}" data-gestione-labels="{&quot;share&quot;:&quot;Quota Tirrenia sul fatturato&quot;,&quot;bands&quot;:&quot;Sopra {t1} di fatturato al mese la quota scende a {r2}, sopra {t2} a {r3}.&quot;,&quot;perDay&quot;:&quot;al giorno&quot;,&quot;unreachable&quot;:&quot;Non raggiungibile con queste scelte&quot;}">
+        <div class="gestione" data-gestione data-gestione-config="{&quot;fee&quot;:{&quot;min&quot;:1000,&quot;max&quot;:2500,&quot;step&quot;:100,&quot;default&quot;:1800},&quot;deposit&quot;:{&quot;min&quot;:3000,&quot;max&quot;:15000,&quot;step&quot;:1000,&quot;default&quot;:3000},&quot;term&quot;:{&quot;options&quot;:[12,24,36],&quot;default&quot;:12},&quot;share&quot;:{&quot;base&quot;:16,&quot;floor&quot;:8,&quot;referenceTurnover&quot;:20000,&quot;discountPer1000Deposit&quot;:0.1,&quot;discountPer12Months&quot;:0.4},&quot;bands&quot;:{&quot;thresholds&quot;:[15000,30000],&quot;step&quot;:-2},&quot;dailyTurnover&quot;:{&quot;min&quot;:150,&quot;max&quot;:2000,&quot;step&quot;:10,&quot;default&quot;:800},&quot;openDays&quot;:{&quot;min&quot;:12,&quot;max&quot;:30,&quot;step&quot;:1,&quot;default&quot;:25},&quot;goodsPercent&quot;:{&quot;min&quot;:20,&quot;max&quot;:45,&quot;step&quot;:1,&quot;default&quot;:32},&quot;staff&quot;:{&quot;min&quot;:0,&quot;max&quot;:12000,&quot;step&quot;:250,&quot;default&quot;:4000},&quot;otherCosts&quot;:{&quot;min&quot;:300,&quot;max&quot;:2500,&quot;step&quot;:50,&quot;default&quot;:900}}" data-gestione-labels="{&quot;share&quot;:&quot;Quota Tirrenia sul fatturato&quot;,&quot;bands&quot;:&quot;La quota scende con il fatturato del mese: {r1} fino a {t1}, {r2} sulla parte fino a {t2}, {r3} oltre.&quot;,&quot;perDay&quot;:&quot;al giorno&quot;,&quot;unreachable&quot;:&quot;Non raggiungibile con queste scelte&quot;,&quot;belowBreakEven&quot;:&quot;Attenzione: con questo incasso sei sotto il pareggio e perdi soldi. Ti servono almeno {perDay} al giorno.&quot;}">
           <div class="gestione__intro">
-            <p>Tirrenia mette il locale pronto e gli strumenti; tu porti la presenza, la squadra e le idee. Più canone fisso, caparra e durata scegli, più bassa è la quota sul fatturato.</p>
+            <p>Tirrenia mette locale, attrezzature e strumenti. Tu gestisci l’attività e paghi un canone fisso più una quota sul fatturato.</p>
             <div class="gestione__roles">
               <div>
                 <h4>Cosa mette Tirrenia</h4>
@@ -874,8 +874,9 @@
               <div class="gestione-field">
                 <label class="gestione-field__label" for="gestione-fee">Canone fisso mensile</label>
                 <output class="gestione-field__value" for="gestione-fee" data-gestione-out="fee" data-unit="eur"></output>
-                <input id="gestione-fee" type="range" min="1000" max="2500" step="100" value="1000" data-gestione-input="fee">
+                <input id="gestione-fee" type="range" min="1000" max="2500" step="100" value="1800" data-gestione-input="fee">
               </div>
+              <p class="gestione-hint">Meno canone, più quota. Più canone, meno quota.</p>
 
               <div class="gestione-field">
                 <label class="gestione-field__label" for="gestione-deposit">Caparra</label>
@@ -898,6 +899,7 @@
                   <span>36 mesi</span>
                 </label></div>
               </div>
+              <p class="gestione-hint">Caparra più alta e impegno più lungo abbassano la quota.</p>
               <p class="gestione-share"><span>Quota Tirrenia sul fatturato</span> <strong data-gestione-out="rate"></strong></p>
               <p class="gestione-bands" data-gestione-out="bands"></p>
             </fieldset>
@@ -935,6 +937,7 @@
               </div>
             </fieldset>
             <div class="gestione-result">
+              <p class="gestione-alert" data-gestione-out="alert" role="status"></p>
               <div class="gestione-result__totals">
                 <p><span>Entrate al mese</span><strong data-gestione-out="turnover"></strong></p>
                 <p><span>Uscite al mese</span><strong data-gestione-out="costs"></strong></p>
@@ -948,7 +951,7 @@
                 <div><dt>Utenze e altre spese</dt><dd data-gestione-out="lineOther"></dd></div>
                 <div class="gestione-result__break-even"><dt>Incasso minimo per andare in pari</dt><dd data-gestione-out="breakEven"></dd></div>
               </dl>
-              <p class="gestione-result__disclaimer">Stima indicativa al mese, IVA esclusa, prima di imposte. I valori di partenza sono esempi: inserisci i tuoi.</p>
+              <p class="gestione-result__disclaimer">Stima indicativa al mese, IVA esclusa, prima delle imposte.</p>
               <a class="button button--primary" href="#contact">Parliamo della gestione</a>
             </div>
           </div>

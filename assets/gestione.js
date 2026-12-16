@@ -1,4 +1,4 @@
-import { gestioneMonth } from './gestione-config.js';
+import { gestioneFeeMax, gestioneMonth } from './gestione-config.js';
 
 const root = document.querySelector('[data-gestione]');
 
@@ -27,7 +27,14 @@ if (root) {
     };
   };
 
+  const feeInput = root.querySelector('[data-gestione-input="fee"]');
+
   const render = () => {
+    const deposit = Number(root.querySelector('[data-gestione-input="deposit"]').value);
+    const term = Number(root.querySelector('[data-gestione-input="term"]:checked').value);
+    const feeMax = gestioneFeeMax(config, deposit, term);
+    feeInput.max = String(feeMax);
+    if (Number(feeInput.value) > feeMax) feeInput.value = String(feeMax);
     const input = read();
     for (const field of root.querySelectorAll('.gestione-field__value')) {
       const raw = input[field.dataset.gestioneOut];
@@ -39,6 +46,7 @@ if (root) {
     out('bands').textContent = labels.bands
       .replace(/\{t1\}/g, eur(t1))
       .replace(/\{t2\}/g, eur(t2))
+      .replace('{r1}', pct(month.bandRates[0]))
       .replace('{r2}', pct(month.bandRates[1]))
       .replace('{r3}', pct(month.bandRates[2]));
     out('turnover').textContent = eur(month.turnover);
@@ -53,7 +61,13 @@ if (root) {
     out('breakEven').textContent =
       month.breakEven === null
         ? labels.unreachable
-        : `${eur(month.breakEven)} (${eur(month.breakEven / input.openDays)} ${labels.perDay})`;
+        : `${eur(month.breakEven)} (${eur(Math.ceil(month.breakEven / input.openDays))} ${labels.perDay})`;
+    out('alert').textContent =
+      month.net >= 0
+        ? ''
+        : month.breakEven === null
+          ? labels.unreachable
+          : labels.belowBreakEven.replace('{perDay}', eur(Math.ceil(month.breakEven / input.openDays)));
   };
 
   root.querySelector('[data-gestione-form]').addEventListener('input', render);
