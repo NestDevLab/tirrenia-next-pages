@@ -373,6 +373,7 @@ a {
 .hero__image {
   position: relative;
   min-height: 700px;
+  margin: 0;
   overflow: hidden;
 }
 
@@ -388,6 +389,19 @@ a {
   height: 100%;
   object-fit: cover;
   object-position: 53% center;
+}
+
+.hero__caption {
+  position: absolute;
+  z-index: 1;
+  bottom: 16px;
+  left: 16px;
+  padding: 5px 11px;
+  color: white;
+  border-radius: 999px;
+  background: rgba(6, 42, 55, 0.78);
+  font-size: 0.78rem;
+  line-height: 1.4;
 }
 
 .proof {
@@ -3331,7 +3345,7 @@ a {
   }
 
   .hero__image {
-    min-height: 610px;
+    min-height: 0;
   }
 
   .proof__inner,
