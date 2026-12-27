@@ -1,18 +1,15 @@
-// Public calculator terms: operator inputs and the published fee, deposit, term and share rules.
+// Public calculator terms: operator inputs and the published fee, deposit and share rules.
 export const gestioneConfig = {
   // Monthly fixed fee, covering the venue. It trades against the share: lowering one raises the
   // other, neutrally at `share.referenceTurnover`. At the highest fee the share is zero.
   fee: { min: 1000, max: 5200, step: 100, default: 3000 },
   // Deposit chosen by the operator.
   deposit: { min: 3000, max: 15000, step: 1000, default: 3000 },
-  // Commitment in months.
-  term: { options: [12, 24, 36], default: 12 },
   // Share of monthly turnover (excluding VAT), in percentage points. The share at the lowest fee
   // is derived so that the highest fee brings it to zero.
   share: {
     referenceTurnover: 20000,
     discountPer1000Deposit: 0.1,
-    discountPer12Months: 0.4,
   },
   // Turnover bands: above each threshold the share is multiplied by the matching factor.
   bands: { thresholds: [15000, 30000], factors: [0.85, 0.7] },
@@ -36,25 +33,24 @@ export function gestioneBaseShare(config) {
   return ((config.fee.max - config.fee.min) * 100) / referenceWeight(config);
 }
 
-function shareBeforeFee(config, deposit, term) {
+function shareBeforeFee(config, deposit) {
   const s = config.share;
   return (
     gestioneBaseShare(config) -
-    ((deposit - config.deposit.min) / 1000) * s.discountPer1000Deposit -
-    ((term - config.term.options[0]) / 12) * s.discountPer12Months
+    ((deposit - config.deposit.min) / 1000) * s.discountPer1000Deposit
   );
 }
 
-export function gestioneShare(config, fee, deposit, term) {
-  const rate = shareBeforeFee(config, deposit, term) - ((fee - config.fee.min) * 100) / referenceWeight(config);
+export function gestioneShare(config, fee, deposit) {
+  const rate = shareBeforeFee(config, deposit) - ((fee - config.fee.min) * 100) / referenceWeight(config);
   // Published to one decimal, and the amounts use exactly the rate shown.
   return Math.max(0, Math.round(rate * 10) / 10);
 }
 
 // Highest fee before the share reaches zero, so a higher fee always lowers the share by the same
 // amount at the reference turnover.
-export function gestioneFeeMax(config, deposit, term) {
-  const room = (shareBeforeFee(config, deposit, term) * referenceWeight(config)) / 100;
+export function gestioneFeeMax(config, deposit) {
+  const room = (shareBeforeFee(config, deposit) * referenceWeight(config)) / 100;
   const steps = Math.floor(Math.round(room * 100) / 100 / config.fee.step);
   return Math.max(config.fee.min, Math.min(config.fee.max, config.fee.min + steps * config.fee.step));
 }
@@ -76,7 +72,7 @@ export function gestioneRoyalty(config, turnover, rate) {
 
 export function gestioneMonth(config, input) {
   const turnover = input.dailyTurnover * input.openDays;
-  const rate = gestioneShare(config, input.fee, input.deposit, input.term);
+  const rate = gestioneShare(config, input.fee, input.deposit);
   const royalty = gestioneRoyalty(config, turnover, rate);
   const goods = (turnover * input.goodsPercent) / 100;
   const costs = input.fee + royalty + goods + input.staff + input.otherCosts;

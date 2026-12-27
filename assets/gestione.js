@@ -14,11 +14,9 @@ if (root) {
 
   const read = () => {
     const value = (name) => Number(root.querySelector(`[data-gestione-input="${name}"]`).value);
-    const term = Number(root.querySelector('[data-gestione-input="term"]:checked').value);
     return {
       fee: value('fee'),
       deposit: value('deposit'),
-      term,
       dailyTurnover: value('dailyTurnover'),
       openDays: value('openDays'),
       goodsPercent: value('goodsPercent'),
@@ -31,8 +29,7 @@ if (root) {
 
   const render = () => {
     const deposit = Number(root.querySelector('[data-gestione-input="deposit"]').value);
-    const term = Number(root.querySelector('[data-gestione-input="term"]:checked').value);
-    const feeMax = gestioneFeeMax(config, deposit, term);
+    const feeMax = gestioneFeeMax(config, deposit);
     feeInput.max = String(feeMax);
     if (Number(feeInput.value) > feeMax) feeInput.value = String(feeMax);
     const input = read();

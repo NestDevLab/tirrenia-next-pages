@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-preview-mode="release" data-content-revision="2026-12-16.5">
+<html lang="en" data-preview-mode="release" data-content-revision="2026-12-27.2">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -852,7 +852,7 @@
             <span class="path-option__teaser">Calculate income, costs and what is left for you.</span>
             <span class="path-option__toggle" aria-hidden="true"></span>
           </summary>
-        <div class="gestione" data-gestione data-gestione-config="{&quot;fee&quot;:{&quot;min&quot;:1000,&quot;max&quot;:5200,&quot;step&quot;:100,&quot;default&quot;:3000},&quot;deposit&quot;:{&quot;min&quot;:3000,&quot;max&quot;:15000,&quot;step&quot;:1000,&quot;default&quot;:3000},&quot;term&quot;:{&quot;options&quot;:[12,24,36],&quot;default&quot;:12},&quot;share&quot;:{&quot;referenceTurnover&quot;:20000,&quot;discountPer1000Deposit&quot;:0.1,&quot;discountPer12Months&quot;:0.4},&quot;bands&quot;:{&quot;thresholds&quot;:[15000,30000],&quot;factors&quot;:[0.85,0.7]},&quot;dailyTurnover&quot;:{&quot;min&quot;:150,&quot;max&quot;:2000,&quot;step&quot;:10,&quot;default&quot;:800},&quot;openDays&quot;:{&quot;min&quot;:12,&quot;max&quot;:30,&quot;step&quot;:1,&quot;default&quot;:25},&quot;goodsPercent&quot;:{&quot;min&quot;:20,&quot;max&quot;:45,&quot;step&quot;:1,&quot;default&quot;:32},&quot;staff&quot;:{&quot;min&quot;:0,&quot;max&quot;:12000,&quot;step&quot;:250,&quot;default&quot;:4000},&quot;otherCosts&quot;:{&quot;min&quot;:300,&quot;max&quot;:2500,&quot;step&quot;:50,&quot;default&quot;:900}}" data-gestione-labels="{&quot;share&quot;:&quot;Tirrenia share of turnover&quot;,&quot;bands&quot;:&quot;The share falls as monthly turnover grows: {r1} up to {t1}, {r2} on the part up to {t2}, {r3} above.&quot;,&quot;perDay&quot;:&quot;per day&quot;,&quot;unreachable&quot;:&quot;Not reachable with these choices&quot;,&quot;belowBreakEven&quot;:&quot;Careful: at this turnover you are below break-even and losing money. You need at least {perDay} a day.&quot;,&quot;noShare&quot;:&quot;With this fee you pay no share of turnover.&quot;}">
+        <div class="gestione" data-gestione data-gestione-config="{&quot;fee&quot;:{&quot;min&quot;:1000,&quot;max&quot;:5200,&quot;step&quot;:100,&quot;default&quot;:3000},&quot;deposit&quot;:{&quot;min&quot;:3000,&quot;max&quot;:15000,&quot;step&quot;:1000,&quot;default&quot;:3000},&quot;share&quot;:{&quot;referenceTurnover&quot;:20000,&quot;discountPer1000Deposit&quot;:0.1},&quot;bands&quot;:{&quot;thresholds&quot;:[15000,30000],&quot;factors&quot;:[0.85,0.7]},&quot;dailyTurnover&quot;:{&quot;min&quot;:150,&quot;max&quot;:2000,&quot;step&quot;:10,&quot;default&quot;:800},&quot;openDays&quot;:{&quot;min&quot;:12,&quot;max&quot;:30,&quot;step&quot;:1,&quot;default&quot;:25},&quot;goodsPercent&quot;:{&quot;min&quot;:20,&quot;max&quot;:45,&quot;step&quot;:1,&quot;default&quot;:32},&quot;staff&quot;:{&quot;min&quot;:0,&quot;max&quot;:12000,&quot;step&quot;:250,&quot;default&quot;:4000},&quot;otherCosts&quot;:{&quot;min&quot;:300,&quot;max&quot;:2500,&quot;step&quot;:50,&quot;default&quot;:900}}" data-gestione-labels="{&quot;share&quot;:&quot;Tirrenia share of turnover&quot;,&quot;bands&quot;:&quot;The share falls as monthly turnover grows: {r1} up to {t1}, {r2} on the part up to {t2}, {r3} above.&quot;,&quot;perDay&quot;:&quot;per day&quot;,&quot;unreachable&quot;:&quot;Not reachable with these choices&quot;,&quot;belowBreakEven&quot;:&quot;Careful: at this turnover you are below break-even and losing money. You need at least {perDay} a day.&quot;,&quot;noShare&quot;:&quot;With this fee you pay no share of turnover.&quot;}">
           <div class="gestione__intro">
             <p>Tirrenia provides the venue, equipment and tools. You run the business and pay a fixed fee plus a share of turnover.</p>
             <div class="gestione__roles">
@@ -864,7 +864,7 @@
                 <h4>What you do</h4>
                 <ul><li>Opening hours, staff and service</li><li>Stock, suppliers and till</li><li>Utilities and running costs</li></ul>
               </div>
-              <p class="gestione__brand-note">Already have a brand? Placing your logo next to the Tirrenia sign is open to negotiation.</p>
+              <p class="gestione__brand-note">Already have a brand? We can agree a rebranding of the shop, with the landlord’s consent.</p>
             </div>
           </div>
           <div class="gestione__calculator" data-gestione-form>
@@ -883,23 +883,8 @@
                 <output class="gestione-field__value" for="gestione-deposit" data-gestione-out="deposit" data-unit="eur"></output>
                 <input id="gestione-deposit" type="range" min="3000" max="15000" step="1000" value="3000" data-gestione-input="deposit">
               </div>
-              <div class="gestione-field gestione-term" role="radiogroup" aria-label="Commitment">
-                <span class="gestione-field__label">Commitment</span>
-                <div class="gestione-term__options">
-                <label class="gestione-term__option">
-                  <input type="radio" name="gestione-term" value="12" data-gestione-input="term" checked>
-                  <span>12 months</span>
-                </label>
-                <label class="gestione-term__option">
-                  <input type="radio" name="gestione-term" value="24" data-gestione-input="term">
-                  <span>24 months</span>
-                </label>
-                <label class="gestione-term__option">
-                  <input type="radio" name="gestione-term" value="36" data-gestione-input="term">
-                  <span>36 months</span>
-                </label></div>
-              </div>
-              <p class="gestione-hint">A larger deposit and a longer commitment lower the share.</p>
+              <p class="gestione-hint">A larger deposit lowers the share.</p>
+              <p class="gestione-hint">The first period runs until 30 June 2027. Continuing after that requires a new agreement with the landlord.</p>
               <p class="gestione-share"><span>Tirrenia share of turnover</span> <strong data-gestione-out="rate"></strong></p>
               <p class="gestione-bands" data-gestione-out="bands"></p>
             </fieldset>
@@ -965,8 +950,8 @@
             <span class="path-option__toggle" aria-hidden="true"></span>
           </summary>
           <div class="sale-card">
-            <p>You take over the premises, fittings, equipment and the activity built up on site, under your own identity. The purchase goes through our broker, Klaassen Horecamakelaars: their listing has the price, the rent and the brochure.</p>
-            <ul><li>Premises through a lease takeover, with the landlord’s consent</li><li>Fittings, equipment and the local activity</li><li>Tirrenia brand and Platform under licence, only if you want them</li></ul>
+            <p>You take over the whole business: fittings, equipment and the activity built up on site, under your own identity. The purchase goes through our broker, Klaassen Horecamakelaars: their listing has the price, the rent and the brochure.</p>
+            <ul><li>Premises by agreement with the landlord: the current lease ends on 30 June 2027</li><li>Fittings, equipment and the local activity</li><li>Tirrenia brand and Platform under licence, only if you want them</li></ul>
             <a class="button button--primary" href="https://www.klaassenbv.nl/bedrijven/object/tirrenia-haarlem-haarlem/" target="_blank" rel="noopener noreferrer">View the broker’s listing</a>
           </div>
         </details>
@@ -979,7 +964,7 @@
         <div class="transition__copy" data-reveal>
           <p class="eyebrow">The handover</p>
           <h2>A planned handover. A new chapter.</h2>
-          <p>The current management is concluding its daily operating involvement and is looking for someone who can lead the next phase with energy, discipline, and a strong local presence.</p>
+          <p>The previous management has ended. We are now looking for someone to take the concept forward with energy, discipline, and a strong local presence, under the Tirrenia name or their own brand.</p>
           <p>The best way to understand Tirrenia is to see the venue, products, and potential for yourself. Visits are by appointment.</p>
         </div>
         <aside class="contact-card" aria-labelledby="contact-title" data-reveal>
@@ -1008,11 +993,11 @@
         </details>
         <details>
           <summary>Do I have to keep the Tirrenia brand?</summary>
-          <p>With a purchase, no: the business is transferred without the brand, which you can license if you want continuity. With management the sign stays Tirrenia; placing your own logo next to it is open to negotiation.</p>
+          <p>With a purchase, no: the business is transferred without the brand, which you can license if you want continuity. With management you can keep Tirrenia or agree a rebranding, with the landlord’s consent.</p>
         </details>
         <details>
           <summary>What is included?</summary>
-          <p>With management, the venue, equipment, platform, support and Tirrenia brand are covered by the fee. With a purchase you take over the premises through a lease takeover, the fittings, equipment and local activity; brand and software are licensed only if you want them. Everything remains subject to verification and the landlord’s consent.</p>
+          <p>With management, the venue, equipment, platform, support and Tirrenia brand are covered by the fee. With a purchase you take over the fittings, equipment and local activity; the premises require an agreement with the landlord; brand and software are licensed only if you want them. Everything remains subject to verification and the landlord’s consent.</p>
         </details>
         <details>
           <summary>What does it cost?</summary>

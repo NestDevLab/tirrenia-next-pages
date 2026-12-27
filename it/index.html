@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it" data-preview-mode="release" data-content-revision="2026-12-16.5">
+<html lang="it" data-preview-mode="release" data-content-revision="2026-12-27.2">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -852,7 +852,7 @@
             <span class="path-option__teaser">Calcola entrate, uscite e quanto ti resta.</span>
             <span class="path-option__toggle" aria-hidden="true"></span>
           </summary>
-        <div class="gestione" data-gestione data-gestione-config="{&quot;fee&quot;:{&quot;min&quot;:1000,&quot;max&quot;:5200,&quot;step&quot;:100,&quot;default&quot;:3000},&quot;deposit&quot;:{&quot;min&quot;:3000,&quot;max&quot;:15000,&quot;step&quot;:1000,&quot;default&quot;:3000},&quot;term&quot;:{&quot;options&quot;:[12,24,36],&quot;default&quot;:12},&quot;share&quot;:{&quot;referenceTurnover&quot;:20000,&quot;discountPer1000Deposit&quot;:0.1,&quot;discountPer12Months&quot;:0.4},&quot;bands&quot;:{&quot;thresholds&quot;:[15000,30000],&quot;factors&quot;:[0.85,0.7]},&quot;dailyTurnover&quot;:{&quot;min&quot;:150,&quot;max&quot;:2000,&quot;step&quot;:10,&quot;default&quot;:800},&quot;openDays&quot;:{&quot;min&quot;:12,&quot;max&quot;:30,&quot;step&quot;:1,&quot;default&quot;:25},&quot;goodsPercent&quot;:{&quot;min&quot;:20,&quot;max&quot;:45,&quot;step&quot;:1,&quot;default&quot;:32},&quot;staff&quot;:{&quot;min&quot;:0,&quot;max&quot;:12000,&quot;step&quot;:250,&quot;default&quot;:4000},&quot;otherCosts&quot;:{&quot;min&quot;:300,&quot;max&quot;:2500,&quot;step&quot;:50,&quot;default&quot;:900}}" data-gestione-labels="{&quot;share&quot;:&quot;Quota Tirrenia sul fatturato&quot;,&quot;bands&quot;:&quot;La quota scende con il fatturato del mese: {r1} fino a {t1}, {r2} sulla parte fino a {t2}, {r3} oltre.&quot;,&quot;perDay&quot;:&quot;al giorno&quot;,&quot;unreachable&quot;:&quot;Non raggiungibile con queste scelte&quot;,&quot;belowBreakEven&quot;:&quot;Attenzione: con questo incasso sei sotto il pareggio e perdi soldi. Ti servono almeno {perDay} al giorno.&quot;,&quot;noShare&quot;:&quot;Con questo canone non paghi quota sul fatturato.&quot;}">
+        <div class="gestione" data-gestione data-gestione-config="{&quot;fee&quot;:{&quot;min&quot;:1000,&quot;max&quot;:5200,&quot;step&quot;:100,&quot;default&quot;:3000},&quot;deposit&quot;:{&quot;min&quot;:3000,&quot;max&quot;:15000,&quot;step&quot;:1000,&quot;default&quot;:3000},&quot;share&quot;:{&quot;referenceTurnover&quot;:20000,&quot;discountPer1000Deposit&quot;:0.1},&quot;bands&quot;:{&quot;thresholds&quot;:[15000,30000],&quot;factors&quot;:[0.85,0.7]},&quot;dailyTurnover&quot;:{&quot;min&quot;:150,&quot;max&quot;:2000,&quot;step&quot;:10,&quot;default&quot;:800},&quot;openDays&quot;:{&quot;min&quot;:12,&quot;max&quot;:30,&quot;step&quot;:1,&quot;default&quot;:25},&quot;goodsPercent&quot;:{&quot;min&quot;:20,&quot;max&quot;:45,&quot;step&quot;:1,&quot;default&quot;:32},&quot;staff&quot;:{&quot;min&quot;:0,&quot;max&quot;:12000,&quot;step&quot;:250,&quot;default&quot;:4000},&quot;otherCosts&quot;:{&quot;min&quot;:300,&quot;max&quot;:2500,&quot;step&quot;:50,&quot;default&quot;:900}}" data-gestione-labels="{&quot;share&quot;:&quot;Quota Tirrenia sul fatturato&quot;,&quot;bands&quot;:&quot;La quota scende con il fatturato del mese: {r1} fino a {t1}, {r2} sulla parte fino a {t2}, {r3} oltre.&quot;,&quot;perDay&quot;:&quot;al giorno&quot;,&quot;unreachable&quot;:&quot;Non raggiungibile con queste scelte&quot;,&quot;belowBreakEven&quot;:&quot;Attenzione: con questo incasso sei sotto il pareggio e perdi soldi. Ti servono almeno {perDay} al giorno.&quot;,&quot;noShare&quot;:&quot;Con questo canone non paghi quota sul fatturato.&quot;}">
           <div class="gestione__intro">
             <p>Tirrenia mette locale, attrezzature e strumenti. Tu gestisci l’attività e paghi un canone fisso più una quota sul fatturato.</p>
             <div class="gestione__roles">
@@ -864,7 +864,7 @@
                 <h4>Cosa fai tu</h4>
                 <ul><li>Aperture, personale e servizio</li><li>Merce, fornitori e cassa</li><li>Utenze e spese operative</li></ul>
               </div>
-              <p class="gestione__brand-note">Hai già un brand? Affiancare il tuo logo all’insegna Tirrenia è negoziabile.</p>
+              <p class="gestione__brand-note">Hai già un brand? Possiamo concordare un rebranding, con il consenso del proprietario del locale.</p>
             </div>
           </div>
           <div class="gestione__calculator" data-gestione-form>
@@ -883,23 +883,8 @@
                 <output class="gestione-field__value" for="gestione-deposit" data-gestione-out="deposit" data-unit="eur"></output>
                 <input id="gestione-deposit" type="range" min="3000" max="15000" step="1000" value="3000" data-gestione-input="deposit">
               </div>
-              <div class="gestione-field gestione-term" role="radiogroup" aria-label="Durata dell’impegno">
-                <span class="gestione-field__label">Durata dell’impegno</span>
-                <div class="gestione-term__options">
-                <label class="gestione-term__option">
-                  <input type="radio" name="gestione-term" value="12" data-gestione-input="term" checked>
-                  <span>12 mesi</span>
-                </label>
-                <label class="gestione-term__option">
-                  <input type="radio" name="gestione-term" value="24" data-gestione-input="term">
-                  <span>24 mesi</span>
-                </label>
-                <label class="gestione-term__option">
-                  <input type="radio" name="gestione-term" value="36" data-gestione-input="term">
-                  <span>36 mesi</span>
-                </label></div>
-              </div>
-              <p class="gestione-hint">Caparra più alta e impegno più lungo abbassano la quota.</p>
+              <p class="gestione-hint">Una caparra più alta abbassa la quota.</p>
+              <p class="gestione-hint">Il primo periodo arriva fino al 30 giugno 2027. Per continuare dopo serve un nuovo accordo con il proprietario del locale.</p>
               <p class="gestione-share"><span>Quota Tirrenia sul fatturato</span> <strong data-gestione-out="rate"></strong></p>
               <p class="gestione-bands" data-gestione-out="bands"></p>
             </fieldset>
@@ -965,8 +950,8 @@
             <span class="path-option__toggle" aria-hidden="true"></span>
           </summary>
           <div class="sale-card">
-            <p>Rilevi sede, arredi, attrezzature e avviamento, con la tua identità. L’acquisto passa dal nostro makelaar, Klaassen Horecamakelaars: nell’annuncio trovi prezzo, affitto e brochure.</p>
-            <ul><li>Sede tramite subentro nel contratto di locazione, con il consenso del locatore</li><li>Arredi, attrezzature e avviamento locale</li><li>Brand e Tirrenia Platform in licenza, solo se li vuoi</li></ul>
+            <p>Rilevi tutta l’attività: arredi, attrezzature e avviamento, con la tua identità. L’acquisto passa dal nostro makelaar, Klaassen Horecamakelaars: nell’annuncio trovi prezzo, affitto e brochure.</p>
+            <ul><li>Sede tramite accordo con il proprietario: il contratto d’affitto attuale termina il 30 giugno 2027</li><li>Arredi, attrezzature e avviamento locale</li><li>Brand e Tirrenia Platform in licenza, solo se li vuoi</li></ul>
             <a class="button button--primary" href="https://www.klaassenbv.nl/bedrijven/object/tirrenia-haarlem-haarlem/" target="_blank" rel="noopener noreferrer">Vedi l’annuncio del makelaar</a>
           </div>
         </details>
@@ -979,7 +964,7 @@
         <div class="transition__copy" data-reveal>
           <p class="eyebrow">Il passaggio</p>
           <h2>Un passaggio programmato. Un nuovo capitolo.</h2>
-          <p>La gestione attuale sta concludendo il proprio coinvolgimento operativo quotidiano e cerca qualcuno che possa guidare la fase successiva con energia, disciplina e presenza locale.</p>
+          <p>La gestione precedente si è conclusa. Ora cerchiamo qualcuno che porti avanti il concept con energia, disciplina e presenza locale, anche con il proprio marchio.</p>
           <p>Il modo migliore per capire Tirrenia è vedere il locale, i prodotti e il potenziale con i propri occhi. Le visite avvengono su appuntamento.</p>
         </div>
         <aside class="contact-card" aria-labelledby="contact-title" data-reveal>
@@ -1008,11 +993,11 @@
         </details>
         <details>
           <summary>Devo mantenere il brand Tirrenia?</summary>
-          <p>Con l’acquisto no: l’attività viene ceduta senza il brand, che puoi avere in licenza se vuoi continuità. Con la gestione l’insegna resta Tirrenia; affiancare il logo del tuo brand è negoziabile.</p>
+          <p>Con l’acquisto no: l’attività viene ceduta senza il brand, che puoi avere in licenza se vuoi continuità. Con la gestione puoi tenere Tirrenia o concordare un rebranding, con il consenso del proprietario del locale.</p>
         </details>
         <details>
           <summary>Che cosa è incluso?</summary>
-          <p>Con la gestione, locale, attrezzature, piattaforma, supporto e brand Tirrenia sono compresi nel canone. Con l’acquisto rilevi la sede tramite subentro nella locazione, arredi, attrezzature e avviamento; brand e software sono in licenza solo se li vuoi. Tutto resta soggetto a verifica e al consenso del locatore.</p>
+          <p>Con la gestione, locale, attrezzature, piattaforma, supporto e brand Tirrenia sono compresi nel canone. Con l’acquisto rilevi arredi, attrezzature e avviamento; per la sede serve un accordo con il proprietario; brand e software sono in licenza solo se li vuoi. Tutto resta soggetto a verifica e al consenso del locatore.</p>
         </details>
         <details>
           <summary>Quanto costa?</summary>
