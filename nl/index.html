@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="nl" data-preview-mode="release" data-content-revision="2026-12-16.5">
+<html lang="nl" data-preview-mode="release" data-content-revision="2026-12-27.2">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -852,7 +852,7 @@
             <span class="path-option__teaser">Bereken inkomsten, kosten en wat er overblijft.</span>
             <span class="path-option__toggle" aria-hidden="true"></span>
           </summary>
-        <div class="gestione" data-gestione data-gestione-config="{&quot;fee&quot;:{&quot;min&quot;:1000,&quot;max&quot;:5200,&quot;step&quot;:100,&quot;default&quot;:3000},&quot;deposit&quot;:{&quot;min&quot;:3000,&quot;max&quot;:15000,&quot;step&quot;:1000,&quot;default&quot;:3000},&quot;term&quot;:{&quot;options&quot;:[12,24,36],&quot;default&quot;:12},&quot;share&quot;:{&quot;referenceTurnover&quot;:20000,&quot;discountPer1000Deposit&quot;:0.1,&quot;discountPer12Months&quot;:0.4},&quot;bands&quot;:{&quot;thresholds&quot;:[15000,30000],&quot;factors&quot;:[0.85,0.7]},&quot;dailyTurnover&quot;:{&quot;min&quot;:150,&quot;max&quot;:2000,&quot;step&quot;:10,&quot;default&quot;:800},&quot;openDays&quot;:{&quot;min&quot;:12,&quot;max&quot;:30,&quot;step&quot;:1,&quot;default&quot;:25},&quot;goodsPercent&quot;:{&quot;min&quot;:20,&quot;max&quot;:45,&quot;step&quot;:1,&quot;default&quot;:32},&quot;staff&quot;:{&quot;min&quot;:0,&quot;max&quot;:12000,&quot;step&quot;:250,&quot;default&quot;:4000},&quot;otherCosts&quot;:{&quot;min&quot;:300,&quot;max&quot;:2500,&quot;step&quot;:50,&quot;default&quot;:900}}" data-gestione-labels="{&quot;share&quot;:&quot;Aandeel Tirrenia in de omzet&quot;,&quot;bands&quot;:&quot;Het aandeel daalt naarmate de maandomzet stijgt: {r1} tot {t1}, {r2} over het deel tot {t2}, {r3} daarboven.&quot;,&quot;perDay&quot;:&quot;per dag&quot;,&quot;unreachable&quot;:&quot;Niet haalbaar met deze keuzes&quot;,&quot;belowBreakEven&quot;:&quot;Let op: bij deze omzet zit je onder het break-evenpunt en verlies je geld. Je hebt minstens {perDay} per dag nodig.&quot;,&quot;noShare&quot;:&quot;Met deze vergoeding betaal je geen aandeel in de omzet.&quot;}">
+        <div class="gestione" data-gestione data-gestione-config="{&quot;fee&quot;:{&quot;min&quot;:1000,&quot;max&quot;:5200,&quot;step&quot;:100,&quot;default&quot;:3000},&quot;deposit&quot;:{&quot;min&quot;:3000,&quot;max&quot;:15000,&quot;step&quot;:1000,&quot;default&quot;:3000},&quot;share&quot;:{&quot;referenceTurnover&quot;:20000,&quot;discountPer1000Deposit&quot;:0.1},&quot;bands&quot;:{&quot;thresholds&quot;:[15000,30000],&quot;factors&quot;:[0.85,0.7]},&quot;dailyTurnover&quot;:{&quot;min&quot;:150,&quot;max&quot;:2000,&quot;step&quot;:10,&quot;default&quot;:800},&quot;openDays&quot;:{&quot;min&quot;:12,&quot;max&quot;:30,&quot;step&quot;:1,&quot;default&quot;:25},&quot;goodsPercent&quot;:{&quot;min&quot;:20,&quot;max&quot;:45,&quot;step&quot;:1,&quot;default&quot;:32},&quot;staff&quot;:{&quot;min&quot;:0,&quot;max&quot;:12000,&quot;step&quot;:250,&quot;default&quot;:4000},&quot;otherCosts&quot;:{&quot;min&quot;:300,&quot;max&quot;:2500,&quot;step&quot;:50,&quot;default&quot;:900}}" data-gestione-labels="{&quot;share&quot;:&quot;Aandeel Tirrenia in de omzet&quot;,&quot;bands&quot;:&quot;Het aandeel daalt naarmate de maandomzet stijgt: {r1} tot {t1}, {r2} over het deel tot {t2}, {r3} daarboven.&quot;,&quot;perDay&quot;:&quot;per dag&quot;,&quot;unreachable&quot;:&quot;Niet haalbaar met deze keuzes&quot;,&quot;belowBreakEven&quot;:&quot;Let op: bij deze omzet zit je onder het break-evenpunt en verlies je geld. Je hebt minstens {perDay} per dag nodig.&quot;,&quot;noShare&quot;:&quot;Met deze vergoeding betaal je geen aandeel in de omzet.&quot;}">
           <div class="gestione__intro">
             <p>Tirrenia levert de locatie, apparatuur en hulpmiddelen. Jij runt de zaak en betaalt een vaste vergoeding plus een aandeel in de omzet.</p>
             <div class="gestione__roles">
@@ -864,7 +864,7 @@
                 <h4>Wat jij doet</h4>
                 <ul><li>Openingstijden, personeel en service</li><li>Inkoop, leveranciers en kassa</li><li>Energie en lopende kosten</li></ul>
               </div>
-              <p class="gestione__brand-note">Heb je al een eigen merk? Je logo naast het Tirrenia-uithangbord plaatsen is bespreekbaar.</p>
+              <p class="gestione__brand-note">Heb je al een eigen merk? We kunnen een rebranding van de zaak afspreken, met toestemming van de verhuurder.</p>
             </div>
           </div>
           <div class="gestione__calculator" data-gestione-form>
@@ -883,23 +883,8 @@
                 <output class="gestione-field__value" for="gestione-deposit" data-gestione-out="deposit" data-unit="eur"></output>
                 <input id="gestione-deposit" type="range" min="3000" max="15000" step="1000" value="3000" data-gestione-input="deposit">
               </div>
-              <div class="gestione-field gestione-term" role="radiogroup" aria-label="Looptijd">
-                <span class="gestione-field__label">Looptijd</span>
-                <div class="gestione-term__options">
-                <label class="gestione-term__option">
-                  <input type="radio" name="gestione-term" value="12" data-gestione-input="term" checked>
-                  <span>12 maanden</span>
-                </label>
-                <label class="gestione-term__option">
-                  <input type="radio" name="gestione-term" value="24" data-gestione-input="term">
-                  <span>24 maanden</span>
-                </label>
-                <label class="gestione-term__option">
-                  <input type="radio" name="gestione-term" value="36" data-gestione-input="term">
-                  <span>36 maanden</span>
-                </label></div>
-              </div>
-              <p class="gestione-hint">Een hogere borg en een langere looptijd verlagen het aandeel.</p>
+              <p class="gestione-hint">Een hogere borg verlaagt het aandeel.</p>
+              <p class="gestione-hint">De eerste periode loopt tot en met 30 juni 2027. Daarna doorgaan kan alleen met een nieuwe overeenkomst met de verhuurder.</p>
               <p class="gestione-share"><span>Aandeel Tirrenia in de omzet</span> <strong data-gestione-out="rate"></strong></p>
               <p class="gestione-bands" data-gestione-out="bands"></p>
             </fieldset>
@@ -965,8 +950,8 @@
             <span class="path-option__toggle" aria-hidden="true"></span>
           </summary>
           <div class="sale-card">
-            <p>Je neemt locatie, inrichting, apparatuur en de opgebouwde activiteit over, met je eigen identiteit. De koop loopt via onze makelaar, Klaassen Horecamakelaars: in hun advertentie staan prijs, huur en brochure.</p>
-            <ul><li>Locatie via contractovername, met toestemming van de verhuurder</li><li>Inrichting, apparatuur en de lokale activiteit</li><li>Merk en Tirrenia Platform in licentie, alleen als je dat wilt</li></ul>
+            <p>Je neemt de hele zaak over: inrichting, apparatuur en de opgebouwde activiteit, met je eigen identiteit. De koop loopt via onze makelaar, Klaassen Horecamakelaars: in hun advertentie staan prijs, huur en brochure.</p>
+            <ul><li>Locatie via een nieuwe overeenkomst met de verhuurder: het huidige huurcontract eindigt op 30 juni 2027</li><li>Inrichting, apparatuur en de lokale activiteit</li><li>Merk en Tirrenia Platform in licentie, alleen als je dat wilt</li></ul>
             <a class="button button--primary" href="https://www.klaassenbv.nl/bedrijven/object/tirrenia-haarlem-haarlem/" target="_blank" rel="noopener noreferrer">Bekijk de advertentie van de makelaar</a>
           </div>
         </details>
@@ -979,7 +964,7 @@
         <div class="transition__copy" data-reveal>
           <p class="eyebrow">De overdracht</p>
           <h2>Een geplande overdracht. Een nieuw hoofdstuk.</h2>
-          <p>Het huidige management rondt de dagelijkse operationele betrokkenheid af en zoekt iemand die de volgende fase kan leiden met energie, discipline en lokale aanwezigheid.</p>
+          <p>De vorige exploitatie is beëindigd. We zoeken nu iemand die het concept voortzet met energie, discipline en lokale aanwezigheid, onder de naam Tirrenia of een eigen merk.</p>
           <p>De beste manier om Tirrenia te begrijpen is de zaak, de producten en de mogelijkheden zelf te bekijken. Bezoeken zijn op afspraak.</p>
         </div>
         <aside class="contact-card" aria-labelledby="contact-title" data-reveal>
@@ -1008,11 +993,11 @@
         </details>
         <details>
           <summary>Moet ik het merk Tirrenia behouden?</summary>
-          <p>Bij koop niet: de zaak wordt overgedragen zonder het merk, dat je in licentie kunt nemen als je continuïteit wilt. Bij uitbating blijft het uithangbord Tirrenia; je eigen logo ernaast plaatsen is bespreekbaar.</p>
+          <p>Bij koop niet: de zaak wordt overgedragen zonder het merk, dat je in licentie kunt nemen als je continuïteit wilt. Bij uitbating kun je Tirrenia behouden of een rebranding afspreken, met toestemming van de verhuurder.</p>
         </details>
         <details>
           <summary>Wat is inbegrepen?</summary>
-          <p>Bij uitbating vallen locatie, apparatuur, platform, ondersteuning en het merk Tirrenia onder de vergoeding. Bij koop neem je de locatie via contractovername, de inrichting, apparatuur en lokale activiteit over; merk en software alleen in licentie als je dat wilt. Alles blijft afhankelijk van controle en de toestemming van de verhuurder.</p>
+          <p>Bij uitbating vallen locatie, apparatuur, platform, ondersteuning en het merk Tirrenia onder de vergoeding. Bij koop neem je de inrichting, apparatuur en lokale activiteit over; voor de locatie is een overeenkomst met de verhuurder nodig; merk en software alleen in licentie als je dat wilt. Alles blijft afhankelijk van controle en de toestemming van de verhuurder.</p>
         </details>
         <details>
           <summary>Wat kost het?</summary>

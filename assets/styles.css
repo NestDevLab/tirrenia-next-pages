@@ -2063,38 +2063,6 @@ a {
   accent-color: var(--sea);
 }
 
-.gestione-term__options {
-  display: flex;
-  grid-column: 1 / -1;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.gestione-term__option input {
-  position: absolute;
-  opacity: 0;
-}
-
-.gestione-term__option span {
-  display: inline-block;
-  padding: 7px 14px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  cursor: pointer;
-  font-weight: 700;
-}
-
-.gestione-term__option input:checked + span {
-  color: white;
-  border-color: var(--sea);
-  background: var(--sea);
-}
-
-.gestione-term__option input:focus-visible + span {
-  outline: 2px solid var(--gold);
-  outline-offset: 2px;
-}
-
 .gestione-hint {
   margin: -6px 0 18px;
   color: var(--muted);
