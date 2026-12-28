@@ -1,4 +1,5 @@
 import './gestione.js';
+import './platform-map.js';
 import { clearChatHistory, readChatHistory, writeChatHistory } from './chat-history.js';
 import { parseChatMarkdown } from './chat-markdown.js';
 
