@@ -960,61 +960,6 @@ a {
   font-size: 0.85rem;
 }
 
-.lever-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
-  margin-top: 60px;
-}
-
-.lever-card {
-  min-height: 360px;
-  padding: 36px;
-  border: 1px solid var(--line);
-  border-radius: 22px;
-  background: rgba(255, 255, 255, 0.64);
-}
-
-.lever-card:nth-child(1) {
-  border-top: 5px solid var(--italia-green);
-}
-
-.lever-card:nth-child(1) .lever-card__number {
-  color: var(--italia-green);
-}
-
-.lever-card:nth-child(2) {
-  border-top: 5px solid var(--italia-red);
-}
-
-.lever-card:nth-child(3) {
-  border-top: 5px solid var(--sea);
-}
-
-.lever-card:nth-child(3) .lever-card__number {
-  color: var(--sea);
-}
-
-.lever-card__number {
-  color: var(--terracotta);
-  font-size: 0.78rem;
-  font-weight: 900;
-  letter-spacing: 0.18em;
-}
-
-.lever-card h3 {
-  margin: 74px 0 16px;
-  font-family: var(--serif);
-  font-size: 2.15rem;
-  font-weight: 500;
-  line-height: 1.05;
-}
-
-.lever-card p {
-  margin: 0;
-  color: var(--muted);
-}
-
 .section-note {
   margin: 28px 0 0;
   color: var(--muted);
@@ -1841,7 +1786,6 @@ a {
 
 /* Readability floor for secondary copy and the illustrative platform UI. */
 .eyebrow,
-.lever-card__number,
 .path-card__eyebrow,
 .path-dialog__eyebrow {
   font-size: 0.84rem;
@@ -3364,17 +3308,8 @@ a {
     margin-top: 56px;
   }
 
-  .lever-grid,
   .paths-grid {
     grid-template-columns: 1fr;
-  }
-
-  .lever-card {
-    min-height: 280px;
-  }
-
-  .lever-card h3 {
-    margin-top: 44px;
   }
 
   .platform-mockup__body {
@@ -3607,7 +3542,6 @@ a {
   }
 
   .profile-panel,
-  .lever-card,
   .path-card,
   .contact-card {
     padding: 28px;
@@ -3628,7 +3562,6 @@ a {
     line-height: 1.08;
   }
 
-  .lever-card h3,
   .path-card h3 {
     font-size: 1.9rem;
   }
