@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-preview-mode="release" data-content-revision="2026-12-28.1">
+<html lang="en" data-preview-mode="release" data-content-revision="2026-12-28.2">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -227,36 +227,259 @@
               <p>It grew out of work on the floor, bringing pricing, sales, stock, suppliers, payroll, accounting, marketing, and channels into one operating method.</p>
               <small>First the real work. Then the system that makes it easier to steer.</small>
             </div>
-            <div class="creator-ecosystem" data-creator-ecosystem role="group" aria-label="Tirrenia Bot connects six operating areas of the platform from the centre">
-              <div class="creator-ecosystem__orbit" aria-hidden="true"><i class="creator-ecosystem__spoke creator-ecosystem__spoke--1"></i><i class="creator-ecosystem__spoke creator-ecosystem__spoke--2"></i><i class="creator-ecosystem__spoke creator-ecosystem__spoke--3"></i><i class="creator-ecosystem__spoke creator-ecosystem__spoke--4"></i><i class="creator-ecosystem__spoke creator-ecosystem__spoke--5"></i><i class="creator-ecosystem__spoke creator-ecosystem__spoke--6"></i></div>
-              <button type="button" class="creator-ecosystem__centre" data-chat-open aria-haspopup="dialog" aria-controls="tirrenia-bot-dialog" aria-label="Talk to Tirrenia Bot">
-                <img src="/assets/tirrenia-bot-avatar.webp" alt="" width="68" height="68">
-                <small>Tirrenia Bot</small>
-                <strong>AI as an operating copilot</strong>
-              </button>
+          </div>
+          <div class="platform-map" data-creator-ecosystem role="group" aria-label="Tirrenia Bot connects six operating areas of the platform from the centre">
+            <canvas class="platform-map__sea" aria-hidden="true"></canvas>
+            <div class="platform-map__panels" aria-live="polite">
+              <div class="map-panel" id="map-panel-pricing" data-map-panel>
+                <div class="map-panel__scene" data-map-scene><svg class="scene scene--pricing" viewBox="0 0 400 226" aria-hidden="true" focusable="false">
+    <clipPath id="scene-pricing-clip"><circle cx="52" cy="108" r="36"/></clipPath>
+    <image class="a-pop" style="--d:0ms" href="/assets/product-sfogliatella.webp" x="16" y="72" width="72" height="72" preserveAspectRatio="xMidYMid slice" clip-path="url(#scene-pricing-clip)"/>
+    <path class="scene-line scene-dash a-fade" style="--d:600ms" d="M104 69H288"/>
 
-        <span class="creator-ecosystem__node creator-ecosystem__node--1" data-creator-ecosystem-node>
-          Pricing and margins
-        </span>
-        <span class="creator-ecosystem__node creator-ecosystem__node--2" data-creator-ecosystem-node>
-          Sales and analysis
-        </span>
-        <span class="creator-ecosystem__node creator-ecosystem__node--3" data-creator-ecosystem-node>
-          Stock and suppliers
-        </span>
-        <span class="creator-ecosystem__node creator-ecosystem__node--4" data-creator-ecosystem-node>
-          People and payroll
-        </span>
-        <span class="creator-ecosystem__node creator-ecosystem__node--5" data-creator-ecosystem-node>
-          Accounting and cash
-        </span>
-        <span class="creator-ecosystem__node creator-ecosystem__node--6" data-creator-ecosystem-node>
-          Marketing and channels
-        </span>
-            </div>
+      <rect class="scene-cost a-grow" style="--d:150ms" x="111" y="130" width="78" height="62" rx="5"/>
+      <rect class="scene-margin a-grow" style="--d:350ms" x="111" y="69" width="78" height="58" rx="5"/>
+      <text x="150" y="217" text-anchor="middle" class="scene-label a-fade" style="--d:270ms">Before</text>
+      <rect class="scene-cost a-grow" style="--d:670ms" x="207" y="102" width="78" height="90" rx="5"/>
+      <rect class="scene-margin scene-thin a-grow" style="--d:870ms" x="207" y="69" width="78" height="30" rx="5"/>
+      <text x="246" y="217" text-anchor="middle" class="scene-label a-fade" style="--d:790ms">Cost up</text>
+      <rect class="scene-cost a-grow" style="--d:1190ms" x="303" y="102" width="78" height="90" rx="5"/>
+      <rect class="scene-margin scene-gold a-grow" style="--d:1390ms" x="303" y="41" width="78" height="58" rx="5"/>
+      <text x="342" y="217" text-anchor="middle" class="scene-label a-fade is-gold" style="--d:1310ms">Proposal</text>
+    <path class="scene-line is-gold a-draw" pathLength="1" style="--d:1750ms" d="M288 69C304 69 300 41 304 41H384"/>
+    <text x="150" y="97" text-anchor="middle" class="scene-label is-inside a-fade" style="--d:650ms">Margin</text>
+    <text x="150" y="167" text-anchor="middle" class="scene-label is-light a-fade" style="--d:650ms">Cost</text></svg></div>
+                <div class="map-panel__copy">
+                  <h3>Pricing and margins</h3>
+                  <p>When a cost changes, you see straight away which products are losing margin.</p>
+                  <div class="map-panel__bot">
+                    <span class="map-panel__slot" data-map-bot-slot></span>
+                    <p><strong>Tirrenia Bot</strong>I prepare the new price. You check it and decide.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="map-panel" id="map-panel-sales" data-map-panel>
+                <div class="map-panel__scene" data-map-scene><svg class="scene scene--sales" viewBox="0 0 400 226" aria-hidden="true" focusable="false">
+    <path class="scene-area a-fade" style="--d:900ms" d="M22 184C46 178 52 128 82 126S118 160 142 150 172 48 204 48 246 138 274 138 306 90 330 92 366 160 382 176V192H22Z"/>
+    <path class="scene-line scene-dash a-fade" style="--d:100ms" d="M22 186C50 180 58 142 86 142S122 160 146 154 176 78 206 78 246 142 276 144 306 118 332 118 366 168 382 180"/>
+    <path class="scene-line is-strong a-draw" pathLength="1" style="--d:200ms;--t:1700ms" d="M22 184C46 178 52 128 82 126S118 160 142 150 172 48 204 48 246 138 274 138 306 90 330 92 366 160 382 176"/>
+    <path class="scene-axis" d="M18 192H386"/>
+    <circle class="scene-dot a-pop" style="--d:620ms" cx="82" cy="126" r="5"/>
+    <circle class="scene-dot a-pop" style="--d:1060ms" cx="204" cy="48" r="5"/>
+    <circle class="scene-ring a-pulse" cx="330" cy="92" r="13"/>
+    <circle class="scene-dot is-gold a-pop" style="--d:1550ms" cx="330" cy="92" r="6"/>
+    <text x="82" y="217" text-anchor="middle" class="scene-label ">Breakfast</text>
+    <text x="204" y="217" text-anchor="middle" class="scene-label ">Lunch</text>
+    <text x="330" y="217" text-anchor="middle" class="scene-label ">Aperitivo</text>
+    <text x="330" y="68" text-anchor="middle" class="scene-label is-gold a-fade" style="--d:1750ms">Growing</text></svg></div>
+                <div class="map-panel__copy">
+                  <h3>Sales and analysis</h3>
+                  <p>See what sells, at what time and on which channel, compared with earlier periods.</p>
+                  <div class="map-panel__bot">
+                    <span class="map-panel__slot" data-map-bot-slot></span>
+                    <p><strong>Tirrenia Bot</strong>I point out what is changing and suggest a test to run at the counter.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="map-panel" id="map-panel-stock" data-map-panel>
+                <div class="map-panel__scene" data-map-scene><svg class="scene scene--stock" viewBox="0 0 400 226" aria-hidden="true" focusable="false">
+    <text x="22" y="40" text-anchor="start" class="scene-label a-fade" style="--d:1000ms">Below the line, reorder</text>
+
+      <clipPath id="scene-jar-0"><path d="M31 76h40c5 6 7 11 7 18v90c0 5-3 8-8 8H32c-5 0-8-3-8-8V94c0-7 2-12 7-18z"/></clipPath>
+      <g clip-path="url(#scene-jar-0)"><rect class="scene-fill a-drain" style="--d:250ms;--from:-16px" x="24" y="100" width="54" height="110"/></g>
+      <path class="scene-glass" d="M31 76h40c5 6 7 11 7 18v90c0 5-3 8-8 8H32c-5 0-8-3-8-8V94c0-7 2-12 7-18z"/>
+      <path class="scene-glass" d="M33 68h36"/>
+      <clipPath id="scene-jar-1"><path d="M99 76h40c5 6 7 11 7 18v90c0 5-3 8-8 8H100c-5 0-8-3-8-8V94c0-7 2-12 7-18z"/></clipPath>
+      <g clip-path="url(#scene-jar-1)"><rect class="scene-fill a-drain" style="--d:360ms;--from:-34px" x="92" y="118" width="54" height="110"/></g>
+      <path class="scene-glass" d="M99 76h40c5 6 7 11 7 18v90c0 5-3 8-8 8H100c-5 0-8-3-8-8V94c0-7 2-12 7-18z"/>
+      <path class="scene-glass" d="M101 68h36"/>
+      <clipPath id="scene-jar-2"><path d="M167 76h40c5 6 7 11 7 18v90c0 5-3 8-8 8H168c-5 0-8-3-8-8V94c0-7 2-12 7-18z"/></clipPath>
+      <g clip-path="url(#scene-jar-2)"><rect class="scene-fill is-gold a-drain" style="--d:470ms;--from:-82px" x="160" y="166" width="54" height="110"/></g>
+      <path class="scene-glass" d="M167 76h40c5 6 7 11 7 18v90c0 5-3 8-8 8H168c-5 0-8-3-8-8V94c0-7 2-12 7-18z"/>
+      <path class="scene-glass" d="M169 68h36"/>
+      <clipPath id="scene-jar-3"><path d="M235 76h40c5 6 7 11 7 18v90c0 5-3 8-8 8H236c-5 0-8-3-8-8V94c0-7 2-12 7-18z"/></clipPath>
+      <g clip-path="url(#scene-jar-3)"><rect class="scene-fill a-drain" style="--d:580ms;--from:-24px" x="228" y="108" width="54" height="110"/></g>
+      <path class="scene-glass" d="M235 76h40c5 6 7 11 7 18v90c0 5-3 8-8 8H236c-5 0-8-3-8-8V94c0-7 2-12 7-18z"/>
+      <path class="scene-glass" d="M237 68h36"/>
+    <path class="scene-line is-gold scene-dash a-fade" style="--d:1000ms" d="M14 150H290"/>
+    <path class="scene-axis" d="M14 196H386"/>
+    <g class="a-arrive" style="--d:1650ms">
+      <rect class="scene-crate" x="308" y="122" width="72" height="70" rx="6"/>
+      <path class="scene-crate" d="M308 145h72M336 122v23h16v-23"/>
+      <path class="scene-check a-draw" pathLength="1" style="--d:2350ms" d="M331 168l10 9 17-18"/>
+    </g>
+    <text x="344" y="217" text-anchor="middle" class="scene-label is-gold a-fade" style="--d:2250ms">Ready</text></svg></div>
+                <div class="map-panel__copy">
+                  <h3>Stock and suppliers</h3>
+                  <p>Usage, stock levels and delivery times sit together, so nothing runs out by surprise.</p>
+                  <div class="map-panel__bot">
+                    <span class="map-panel__slot" data-map-bot-slot></span>
+                    <p><strong>Tirrenia Bot</strong>I prepare the reorder. You check it and decide.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="map-panel" id="map-panel-people" data-map-panel>
+                <div class="map-panel__scene" data-map-scene><svg class="scene scene--people" viewBox="0 0 400 226" aria-hidden="true" focusable="false">
+    <path class="scene-area a-fade" style="--d:100ms" d="M22 112C60 104 82 98 114 96S178 92 212 78 254 26 286 26 320 58 352 70V118H22Z"/>
+    <path class="scene-line a-draw" pathLength="1" style="--d:100ms;--t:1100ms" d="M22 112C60 104 82 98 114 96S178 92 212 78 254 26 286 26 320 58 352 70"/>
+    <text x="22" y="40" text-anchor="start" class="scene-label a-fade" style="--d:700ms">Footfall</text>
+    <path class="scene-line scene-dash is-gold a-fade" style="--d:1500ms" d="M285 34V160"/>
+    <rect class="scene-pill a-slide" style="--d:450ms" x="22" y="134" width="136" height="22" rx="11"/><rect class="scene-pill a-slide" style="--d:580ms" x="218" y="134" width="136" height="22" rx="11"/><rect class="scene-pill a-slide" style="--d:710ms" x="71" y="165" width="87" height="22" rx="11"/><rect class="scene-pill a-slide" style="--d:840ms" x="169" y="165" width="87" height="22" rx="11"/><rect class="scene-pill a-slide" style="--d:970ms" x="316" y="165" width="38" height="22" rx="11"/>
+    <rect class="scene-pill is-gap a-pop" style="--d:1600ms" x="267" y="165" width="38" height="22" rx="11"/>
+    <path class="scene-plus a-pop" style="--d:1800ms" d="M286 171v10M281 176h10"/>
+    <text x="40" y="217" text-anchor="middle" class="scene-label ">M</text><text x="89" y="217" text-anchor="middle" class="scene-label ">T</text><text x="138" y="217" text-anchor="middle" class="scene-label ">W</text><text x="187" y="217" text-anchor="middle" class="scene-label ">T</text><text x="236" y="217" text-anchor="middle" class="scene-label ">F</text><text x="285" y="217" text-anchor="middle" class="scene-label is-gold">S</text><text x="334" y="217" text-anchor="middle" class="scene-label ">S</text></svg></div>
+                <div class="map-panel__copy">
+                  <h3>People and payroll</h3>
+                  <p>Shifts, hours and footfall sit side by side, so you see where one more person is needed.</p>
+                  <div class="map-panel__bot">
+                    <span class="map-panel__slot" data-map-bot-slot></span>
+                    <p><strong>Tirrenia Bot</strong>I find the moments with thin cover and the hours to check.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="map-panel" id="map-panel-accounting" data-map-panel>
+                <div class="map-panel__scene" data-map-scene><svg class="scene scene--accounting" viewBox="0 0 400 226" aria-hidden="true" focusable="false">
+    <text x="84" y="34" text-anchor="middle" class="scene-label ">Invoices</text><text x="316" y="34" text-anchor="middle" class="scene-label ">Movements</text>
+
+      <g class="a-slide" style="--d:100ms">
+        <rect class="scene-doc" x="22" y="52" width="124" height="28" rx="6"/>
+        <path class="scene-ink" d="M36 66h42M114 66h18"/>
+      </g>
+      <g class="a-slide" style="--d:190ms">
+        <rect class="scene-doc" x="22" y="90" width="124" height="28" rx="6"/>
+        <path class="scene-ink" d="M36 104h59M114 104h18"/>
+      </g>
+      <g class="a-slide" style="--d:280ms">
+        <rect class="scene-doc" x="22" y="128" width="124" height="28" rx="6"/>
+        <path class="scene-ink" d="M36 142h50M114 142h18"/>
+      </g>
+      <g class="a-slide" style="--d:370ms">
+        <rect class="scene-doc is-gold" x="22" y="166" width="124" height="28" rx="6"/>
+        <path class="scene-ink" d="M36 180h67M114 180h18"/>
+      </g>
+
+      <g class="a-arrive" style="--d:160ms">
+        <rect class="scene-doc" x="254" y="52" width="124" height="28" rx="6"/>
+        <path class="scene-ink" d="M268 66h42M346 66h18"/>
+      </g>
+      <g class="a-arrive" style="--d:250ms">
+        <rect class="scene-doc" x="254" y="90" width="124" height="28" rx="6"/>
+        <path class="scene-ink" d="M268 104h59M346 104h18"/>
+      </g>
+      <g class="a-arrive" style="--d:340ms">
+        <rect class="scene-doc" x="254" y="128" width="124" height="28" rx="6"/>
+        <path class="scene-ink" d="M268 142h50M346 142h18"/>
+      </g>
+      <g class="a-arrive" style="--d:430ms">
+        <rect class="scene-doc" x="254" y="166" width="124" height="28" rx="6"/>
+        <path class="scene-ink" d="M268 180h67M346 180h18"/>
+      </g>
+    <path class="scene-line is-strong a-draw" pathLength="1" style="--d:800ms" d="M146 66C196 66 204 104 254 104"/><path class="scene-line is-strong a-draw" pathLength="1" style="--d:1080ms" d="M146 104C196 104 204 66 254 66"/><path class="scene-line is-strong a-draw" pathLength="1" style="--d:1360ms" d="M146 142C196 142 204 180 254 180"/>
+    <path class="scene-line scene-dash is-gold a-fade" style="--d:1800ms" d="M146 180H186"/>
+    <circle class="scene-ring a-pulse" cx="196" cy="180" r="12"/>
+    <circle class="scene-dot is-gold a-pop" style="--d:1900ms" cx="196" cy="180" r="6"/>
+    <text x="196" y="217" text-anchor="middle" class="scene-label is-gold a-fade" style="--d:2000ms">To check</text></svg></div>
+                <div class="map-panel__copy">
+                  <h3>Accounting and cash</h3>
+                  <p>Invoices, takings and bank movements are read together, with no chasing documents.</p>
+                  <div class="map-panel__bot">
+                    <span class="map-panel__slot" data-map-bot-slot></span>
+                    <p><strong>Tirrenia Bot</strong>I show you what adds up and what still needs checking.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="map-panel" id="map-panel-marketing" data-map-panel>
+                <div class="map-panel__scene" data-map-scene><svg class="scene scene--marketing" viewBox="0 0 400 226" aria-hidden="true" focusable="false">
+    <circle class="scene-wave a-wave" cx="200" cy="118" r="96"/>
+    <circle class="scene-wave a-wave" style="--d:500ms" cx="200" cy="118" r="70"/>
+
+      <path class="scene-line is-strong a-draw" pathLength="1" style="--d:500ms" d="M200 118C160 118 150 46 88 46"/>
+      <g class="a-pop" style="--d:920ms">
+        <rect class="scene-chip" x="26" y="27" width="124" height="38" rx="19"/>
+        <text x="88" y="51.5" text-anchor="middle" class="scene-label is-light">Counter</text>
+      </g>
+      <path class="scene-line is-gold a-draw" pathLength="1" style="--d:720ms" d="M200 118C240 118 250 46 312 46"/>
+      <g class="a-pop" style="--d:1140ms">
+        <rect class="scene-chip is-gold" x="250" y="27" width="124" height="38" rx="19"/>
+        <text x="312" y="51.5" text-anchor="middle" class="scene-label is-inside">Delivery</text>
+      </g>
+      <path class="scene-line is-strong a-draw" pathLength="1" style="--d:940ms" d="M200 118C160 118 150 190 88 190"/>
+      <g class="a-pop" style="--d:1360ms">
+        <rect class="scene-chip" x="26" y="171" width="124" height="38" rx="19"/>
+        <text x="88" y="195.5" text-anchor="middle" class="scene-label is-light">Menu</text>
+      </g>
+      <path class="scene-line is-strong a-draw" pathLength="1" style="--d:1160ms" d="M200 118C240 118 250 190 312 190"/>
+      <g class="a-pop" style="--d:1580ms">
+        <rect class="scene-chip" x="250" y="171" width="124" height="38" rx="19"/>
+        <text x="312" y="195.5" text-anchor="middle" class="scene-label is-light">Promotions</text>
+      </g>
+    <clipPath id="scene-marketing-clip"><circle cx="200" cy="118" r="42"/></clipPath>
+    <g class="a-pop" style="--d:0ms">
+      <circle class="scene-plate" cx="200" cy="118" r="47"/>
+      <image href="/assets/product-lasagna.webp" x="158" y="76" width="84" height="84" preserveAspectRatio="xMidYMid slice" clip-path="url(#scene-marketing-clip)"/>
+    </g></svg></div>
+                <div class="map-panel__copy">
+                  <h3>Marketing and channels</h3>
+                  <p>Products and offers stay consistent across the counter, delivery, menu and promotions.</p>
+                  <div class="map-panel__bot">
+                    <span class="map-panel__slot" data-map-bot-slot></span>
+                    <p><strong>Tirrenia Bot</strong>I compare the channels and suggest what to feature on each.</p>
+                  </div>
+                </div>
+              </div></div>
+            <button type="button" class="creator-ecosystem__centre" data-map-bot data-chat-open aria-haspopup="dialog" aria-controls="tirrenia-bot-dialog" aria-label="Talk to Tirrenia Bot">
+              <img src="/assets/tirrenia-bot-avatar.webp" alt="" width="68" height="68">
+              <small>Tirrenia Bot</small>
+              <strong>AI as an operating copilot</strong>
+            </button>
+
+              <button class="platform-map__node" type="button" aria-expanded="false" aria-controls="map-panel-pricing" data-creator-ecosystem-node>
+                <span class="platform-map__disc"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M4 12.6V5.2C4 4.5 4.5 4 5.2 4h7.4L21 12.4 12.4 21z"/><circle cx="8.6" cy="8.6" r="1.5"/></svg></span>
+                <span class="platform-map__name">Pricing and margins</span>
+              </button>
+              <button class="platform-map__node" type="button" aria-expanded="false" aria-controls="map-panel-sales" data-creator-ecosystem-node>
+                <span class="platform-map__disc"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M3 18c3.2 0 3.6-7 6.4-7s2.8 4 5 4S17.6 5 21 5"/><path d="M3 21.2h18"/></svg></span>
+                <span class="platform-map__name">Sales and analysis</span>
+              </button>
+              <button class="platform-map__node" type="button" aria-expanded="false" aria-controls="map-panel-stock" data-creator-ecosystem-node>
+                <span class="platform-map__disc"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M7.5 3h9M8.4 3v3.2C6.6 7.2 5.8 8.6 5.8 10.6V19c0 1.2.8 2 2 2h8.4c1.2 0 2-.8 2-2v-8.4c0-2-.8-3.4-2.6-4.4V3"/><path d="M5.8 14.2c2-1.3 4.1 1.3 6.2 0s4.2-1.3 6.2 0"/></svg></span>
+                <span class="platform-map__name">Stock and suppliers</span>
+              </button>
+              <button class="platform-map__node" type="button" aria-expanded="false" aria-controls="map-panel-people" data-creator-ecosystem-node>
+                <span class="platform-map__disc"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><circle cx="8.6" cy="8" r="3.4"/><path d="M2.6 20c.3-4 2.6-6 6-6s5.7 2 6 6"/><path d="M15.4 4.9a3.4 3.4 0 0 1 0 6.2M17.4 14.4c2.4.7 3.8 2.6 4 5.6"/></svg></span>
+                <span class="platform-map__name">People and payroll</span>
+              </button>
+              <button class="platform-map__node" type="button" aria-expanded="false" aria-controls="map-panel-accounting" data-creator-ecosystem-node>
+                <span class="platform-map__disc"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M5.5 3v18l2.2-1.6L9.9 21l2.1-1.6 2.1 1.6 2.2-1.6 2.2 1.6V3l-2.2 1.6L14.1 3 12 4.6 9.9 3 7.7 4.6z"/><path d="M9 10h6M9 14h4"/></svg></span>
+                <span class="platform-map__name">Accounting and cash</span>
+              </button>
+              <button class="platform-map__node" type="button" aria-expanded="false" aria-controls="map-panel-marketing" data-creator-ecosystem-node>
+                <span class="platform-map__disc"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="2.6"/><path d="M7.6 16.4a6.2 6.2 0 0 1 0-8.8M16.4 7.6a6.2 6.2 0 0 1 0 8.8M4.6 19.4a10.4 10.4 0 0 1 0-14.8M19.4 4.6a10.4 10.4 0 0 1 0 14.8"/></svg></span>
+                <span class="platform-map__name">Marketing and channels</span>
+              </button>
+            <p class="platform-map__hint">Tap an area to see what it does.</p>
+            <button type="button" class="platform-map__back" data-map-back hidden>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg>
+              All areas
+            </button>
+            <p class="platform-map__note">Illustrative examples</p>
           </div>
         </div>
-        <div class="platform-mockup" data-platform-mockup data-reveal>
+        <div class="platform-demo" data-platform-demo data-reveal>
+          <div class="platform-demo__door">
+            <div class="platform-demo__copy">
+              <h3>Take a closer look at the platform</h3>
+              <p>A demo to browse: the shop’s products and prices, finance, people and insights.</p>
+              <button type="button" class="platform-demo__toggle" aria-expanded="true" aria-controls="platform-demo-body" data-demo-toggle data-open-label="Open the demo" data-close-label="Close the demo">
+                <span data-demo-label>Open the demo</span>
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+            </div>
+            <div class="platform-demo__plates" aria-hidden="true"><span>Insights</span><span>People</span><span>Finance</span><span>Inventory</span></div>
+          </div>
+          <div class="platform-demo__body" id="platform-demo-body" data-demo-body>
+            <div class="platform-demo__clip">
+        <div class="platform-mockup" data-platform-mockup>
           <div class="platform-mockup__bar">
             <span class="platform-brand">
               <img src="/assets/logo-tirrenia.svg" alt="Tirrenia" width="144" height="64">
@@ -809,6 +1032,10 @@
           </aside>
         </div>
           <p class="platform-mockup__note">Interface reconstructed. Product prices verified on 2 August 2026; charts and suggestions are illustrative.</p>
+        </div>
+              <button type="button" class="platform-demo__end" data-demo-toggle>Close the demo</button>
+            </div>
+          </div>
         </div>
         <p class="caveat">Software, data, support, and actual availability will be defined in the chosen package after a technical review.</p>
       </div>
